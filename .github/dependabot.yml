@@ -46,7 +46,6 @@ updates:
         - "semantic-release-pypi"
         - "conventional-changelog-conventionalcommits"
         - "typescript"
-        - "gradle-semantic-release-plugin"
         - "@droidsolutions-oss/semantic-release-nuget"
 - package-ecosystem: "github-actions"
   directory: "/"
