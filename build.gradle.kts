@@ -94,9 +94,6 @@ val signingPassword: String? = providers.environmentVariable("GRADLE_SIGNING_PAS
 signing {
     if (!signingKey.isNullOrBlank() && !signingPassword.isNullOrBlank()) {
         useInMemoryPgpKeys(signingKey, signingPassword)
-        sign(configurations.archives.get())
         sign(publishing.publications["mavenJava"])
-    } else {
-        logger.warn("The signing key and password are null. This can be ignored if this is a pull request.")
     }
 }
