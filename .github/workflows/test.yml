@@ -25,6 +25,8 @@ jobs:
         echo "::set-output name=version::$(swift -version | head -n 1 | sed s/,// )"
       shell: bash
     - uses: actions/checkout@v7
+      with:
+        persist-credentials: false
     - name: Cache resolved dependencies
       id: cache-resolved-dependencies
       uses: actions/cache@v6
@@ -40,3 +42,5 @@ jobs:
       run: ${{ env.swift_package_resolve }}
     - name: Test
       run: ${{ env.swift_test }}
+permissions:
+  contents: read
