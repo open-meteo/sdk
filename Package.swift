@@ -15,7 +15,7 @@ let package = Package(
             targets: ["OpenMeteoSdk"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/google/flatbuffers.git", exact: "25.9.23")
+        .package(url: "https://github.com/google/flatbuffers.git", exact: "26.12.11")
     ],
     targets: [
         .target(

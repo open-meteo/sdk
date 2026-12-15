@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/google/flatbuffers.git",
       "state" : {
-        "revision" : "187240970746d00bbd26b0f5873ed54d2477f9f3",
-        "version" : "25.9.23"
+        "revision" : "2dd7856f43061de02fae4f41470149fe108dd1b8",
+        "version" : "26.12.11"
       }
     }
   ],
