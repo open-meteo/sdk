@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/gradle-wrapper.yml':
         - 'actions/checkout@v7'
-        - 'gradle/actions@v3'
+        - 'gradle/actions@v6'
     '.github/workflows/plumber.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'getplumber/plumber@ec8cb3a7edd6a324b33e85109b627b2df6023d94'
@@ -81,14 +81,9 @@ dependencies:
         commit: 'sha1-6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee'
         owner_id: 9919
         repo_id: 259445878
-    'gradle/actions@v3':
-        ref: 'v3'
-        commit: 'sha1-d9c87d481d55275bb5441eef3fe0e46805f9ef70'
-        owner_id: 124156
-        repo_id: 743626948
     'gradle/actions@v6':
         ref: 'v6'
-        commit: 'sha1-8da46b539cd8fe6ab27ca75128919a18d757604c'
+        commit: 'sha1-e8fca55a592a1b6a1217db26eec54c8faaf5aceb'
         owner_id: 124156
         repo_id: 743626948
     'nuget/login@v1':
